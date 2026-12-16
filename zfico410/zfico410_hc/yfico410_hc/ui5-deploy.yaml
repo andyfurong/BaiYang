@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.json
+
+specVersion: "4.0"
+metadata:
+  name: yfico410hc
+type: application
+builder:
+  resources:
+    excludes:
+      - /test/**
+      - /localService/**
+  customTasks:
+    - name: deploy-to-abap
+      afterTask: generateCachebusterInfo
+      configuration:
+        target:
+          url: https://my201481-api.s4hana.sapcloud.cn
+          authenticationType: reentranceTicket # SAML support for vscode
+        app:
+          name: YFICO410_HC
+          description: 代开金税发票红冲
+          package: ZLOCAL_YS_001
+          transport: ''
+        exclude:
+          - /test/
+          - /localService/

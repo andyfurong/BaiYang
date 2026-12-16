@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"name": "ZLOCAL_YS_001 [H08]",
+			"uri": "abap:/repotree-v1/H08/System Library/ZLOCAL/ZLOCAL_YS_001"
+		},
+		{
+			"name": "ZCUSTOM_DEVELOPMENT [H08]",
+			"uri": "abap:/repotree-v1/H08/System Library/ZCUSTOM_DEVELOPMENT"
+		}
+	]
+}
