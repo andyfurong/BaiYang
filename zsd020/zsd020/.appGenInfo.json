@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Thu Dec 24 2026 14:38:02 GMT+0800 (中国标准时间)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP Cloud)",
+    "metadataFilename": "",
+    "serviceUrl": "https://my201481-api.s4hana.sapcloud.cn/sap/opu/odata4/sap/zsb_sd020/srvd/sap/zsd_sd020/0001/",
+    "appName": "zsd020",
+    "appTitle": "BP信用历史数据查询",
+    "appDescription": "BP信用历史数据查询",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.148.12",
+    "enableEslint": true,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.34.0",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "BPCredit_Log"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```",
+    "valueHelpDownloaded": true
+  }
+}
